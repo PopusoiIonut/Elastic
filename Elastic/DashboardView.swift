@@ -68,6 +68,8 @@ struct DashboardView: View {
                                 }
                             }
                         }
+                        
+                        brandFooter
                     }
                     .padding()
                 }
@@ -178,6 +180,22 @@ struct DashboardView: View {
             .tint(.blue)
         }
         .foregroundStyle(.secondary)
+    }
+    
+    private var brandFooter: some View {
+        VStack(spacing: 8) {
+            Text("Built for the brilliant ADHD brain.")
+                .font(.caption)
+                .foregroundStyle(.secondary.opacity(0.5))
+            
+            Text("BITFORGE LABS 2026")
+                .font(.system(size: 10, weight: .black))
+                .foregroundStyle(.blue.opacity(0.3))
+                .tracking(2)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.top, 40)
+        .padding(.bottom, 20)
     }
     
     private func handleCompletion(_ habit: Habit, intensity: habitIntensity) {
