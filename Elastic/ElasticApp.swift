@@ -1,3 +1,4 @@
+// 🚀 Elastic ADHD Support App - Initialized February 2026
 import SwiftUI
 import SwiftData
 
